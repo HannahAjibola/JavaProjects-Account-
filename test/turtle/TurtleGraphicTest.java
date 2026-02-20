@@ -26,5 +26,6 @@ public class TurtleGraphicTest {
         Turtle tortise = new Turtle();
        // Direction.turnRight();
         //assertEquals(Direction.EAST, tortise.getCurrentDirection());
+        System.out.println("hello world ");
     }
 }
