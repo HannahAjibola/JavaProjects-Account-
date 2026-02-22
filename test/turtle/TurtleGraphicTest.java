@@ -12,20 +12,48 @@ public class TurtleGraphicTest {
     @Test
     public void test_that_pen_movesDown(){
         Turtle tortise = new Turtle();
-        tortise.movePenDown();
+        tortise.movePen();
         assertFalse(tortise.penIsDown());
     }
     @Test
-    public void test_that_pen_monorthvesUp(){
+    public void test_that_pen_movesUp(){
         Turtle tortise = new Turtle();
-        tortise.movePenDown();
+        tortise.movePen();
       assertTrue(tortise.penIsUp());
     }
     @Test
     public void test_that_it_turns_right_from_north(){
         Turtle tortise = new Turtle();
-       // Direction.turnRight();
-        //assertEquals(Direction.EAST, tortise.getCurrentDirection());
-        System.out.println("hello world ");
+        //Direction.turnRight(Direction.EAST);
+        assertEquals(Direction.NORTH, tortise.getCurrentDirection());
+//        Direction.turnRight(Direction.EAST);
+
     }
+    @Test
+    public void test_that_it_turns_left_from_north(){
+        Turtle tortise = new Turtle();
+
+        assertEquals(Direction.NORTH,tortise.getCurrentDirection());
+
+        tortise.turnRight();
+        tortise.turnRight();
+        tortise.turnRight();
+        assertEquals(Direction.WEST, tortise.getCurrentDirection());
+        
+    }
+    @Test
+    public void test_that_it_turns_left_from_south(){
+        Turtle tortise = new Turtle();
+
+        assertEquals(Direction.NORTH,tortise.getCurrentDirection());
+
+        tortise.turnLeft();
+        tortise.turnLeft();
+        tortise.turnLeft();
+        assertEquals(Direction.EAST, tortise.getCurrentDirection());
+
+
+    }
+
+
 }
